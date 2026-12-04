@@ -95,6 +95,21 @@ The frozen rule selected only the control and ULENS-035 for refitting. After rea
 
 **The control does not validate cleanly.** Gaia19bld's Einstein radius is known from finite-source effects and interferometry (Rybicki et al. 2022; value as quoted by DPAC). All three codes and the catalogue give 0.49–0.52 mas. The shortfall does not change when transits near the peak are dropped, when the published parallax is used, or when the trajectory is refitted; the published blend fraction is consistent with no blended light, and in the Gaia photometry a blend large enough to close the gap is ruled out (reaching 0.76 mas needs about half the light to be blended, at a cost in χ² of several thousand). We could not identify the cause, and cannot say whether it would scale other events' values or add a fixed offset. A shortfall of this size would lift the ULENS-073 upper limit above its predicted range, so that event is "not confirmed", not "contradicted".
 
+**Why is the control low? Tests added after release 0.1.1** (outside the rules fixed in advance; `results/gaia_ml/control/`). None of the explanations we could test with public data accounts for the shortfall.
+
+| Candidate explanation | Test | Result |
+|---|---|---|
+| Noise, or errors shared by stars in the same scans | The control's lensing template fitted to 24 comparison stars of similar brightness and colour within 0.06 degrees | Placebo values scatter by 0.075 mas around +0.03 mas, matching the formal error (0.078). The control's 0.50 mas is a real signal and sits 3.6 placebo sigmas below 0.765 |
+| Shared calibration errors at the dates that matter | The comparison stars' mean along-scan residual per transit subtracted from the control | Fit improves (chi-squared 130 to 98) but the Einstein radius stays 0.47 ± 0.07 mas |
+| A faint neighbour pulling the light centre as the target brightened | Sky-fixed term proportional to 1 - 1/A added | Not significant; 0.50-0.52 mas |
+| Brightness-dependent along-scan offset | Term proportional to the brightening, one coefficient per field of view | Significant: -0.062 ± 0.014 and +0.038 ± 0.015 mas per magnitude in the two fields (chi-squared 130 to 90). It explains the excess scatter near the peak but leaves the Einstein radius at 0.52 ± 0.07 mas |
+| Proper motion absorbing part of the signal | Proper motion fixed to the Gaia DR3 value, measured before the event | 0.49-0.50 mas |
+| Wrong trajectory shape from Gaia-only photometry | A 0.765 mas signal with the published geometry projected onto our fit | 98-99 percent would be recovered |
+| Errors too small while the star was bright | Extra noise on brightened transits, or on all | 0.48-0.49 mas; still 3.4-3.7 sigma low |
+| An instrument effect in one field of view | Separate Einstein radius per field of view | 0.65 ± 0.09 and 0.36 ± 0.08 mas, but comparison stars show per-field differences of the same size (0.19 mas scatter), so the split is not significant |
+
+Two things stand out. First, the control lies at the very end of the DR4 time span: 86 of its 95 transits precede the peak, the 9 that follow carry about half of the information on the Einstein radius, and coverage stops 1.6 timescales after the peak. Second, #0826 is a different case: 40 transits before the peak and 54 after, a brightening of at most 0.6 mag, the same Einstein radius in both fields of view (4.4 and 4.7 mas), and 4.5-4.8 mas in every time window including one restricted to baseline brightness. The control is therefore a weak guide to #0826, but its shortfall remains unexplained. The two other events with an outside estimate also read low in the catalogue (Gaia16aye, a binary lens, at 0.58 of its published value; GaiaDR3-ULENS-001 at 0.81 of an earlier model-dependent estimate), which is what DPAC's simulations lead one to expect when any blended light is present (Pucek et al. 2026).
+
 **GaiaDR4-ULENS-0826 (source 4511290951726598656).**
 
 ![Light curve](figures/fig2_0826_lightcurve.png)
@@ -130,7 +145,7 @@ The frozen rule selected only the control and ULENS-035 for refitting. After rea
 - No Gaia detection efficiency, hence no rate, optical depth or dark-matter-fraction limit.
 - Only six events were refitted from epoch data; the statements about DPAC's other candidates rest on the archive values and DPAC's published mass table, not on refits.
 - Not tested for #0826: a binary source (orbital motion can mimic parallax), finite-source effects, a luminous-lens model, ground-based photometry of the 2016 peak, and high-resolution imaging, which could now separate lens and source (about 0.1–0.2 arcsec apart) and settle the blend question.
-- The cause of the control's shortfall.
+- The cause of the control's shortfall (eight candidate explanations tested and excluded; see Section 5).
 - Known issue in the shipped outputs: the first refit's "blend" mass interval for #0826 (`results/gaia_ml/epoch/mass_own.json`) used an unphysical blend fraction of 1.4 and should be ignored; its placebo p-values are conservative but uninformative because the real signal leaks into the shifted-time placebos.
 - The novelty statements rest on searches of arXiv, GitHub and Zenodo on 3 December 2026 and may already be out of date.
 

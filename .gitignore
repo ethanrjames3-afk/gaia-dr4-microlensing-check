@@ -6,3 +6,4 @@ data/gaia_ml/epoch/
 synth_out/
 # the consortium's ancillary tables are fetched from arXiv, not redistributed
 data/gaia_ml/dpac_anc/
+data/gaia_ml/control_comp/

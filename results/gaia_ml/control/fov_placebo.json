@@ -1,0 +1,24 @@
+{
+ "control": {
+  "fov1": 0.6511831426449008,
+  "fov2": 0.36261768789252,
+  "diff": 0.2885654547523808,
+  "diff_err": 0.11501160040944855,
+  "z": 2.5090117320780654,
+  "n_post_fov1": 4,
+  "n_post_fov2": 5,
+  "n_m3_m1_fov1": 5,
+  "n_m3_m1_fov2": 5,
+  "mean_brightening_mag_post_fov1": 0.6096043049523534,
+  "mean_brightening_mag_post_fov2": 0.511948052604468
+ },
+ "n_comparison": 24,
+ "comparison_fov1_mean": 0.02114025234650896,
+ "comparison_fov2_mean": 0.04459201470965552,
+ "comparison_diff_mean": -0.023451762363146573,
+ "comparison_diff_std": 0.1909165431016858,
+ "comparison_z_std": 1.4292109458463051,
+ "comparison_max_abs_z": 3.5041489022314996,
+ "n_comparison_with_abs_z_ge_2p5": 2,
+ "control_diff_in_comparison_sigmas": 1.634312103322241
+}
