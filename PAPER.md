@@ -4,6 +4,8 @@
 
 *Draft of 3 December 2026. Not peer reviewed. Machine-assisted: see "How this was made".*
 
+*Archived version 0.1.0: doi:10.5281/zenodo.24809467. Code and results: https://github.com/ethanrjames3-afk/gaia-dr4-microlensing-check*
+
 ## Summary
 
 Gaia Data Release 4 lists 1,360 microlensing events with, for the first time, an astrometric Einstein radius and a microlensing parallax per event; together they give the lens mass. The Gaia consortium (DPAC) has already published masses for 192 events and named 11 black-hole-mass lens candidates (Wyrzykowski et al. 2026). We repeated the catalogue-level search under rules written down before we opened the table's mass-related columns (but after reading DPAC's paper; see Section 1), and asked whether anything in it points to primordial black holes.

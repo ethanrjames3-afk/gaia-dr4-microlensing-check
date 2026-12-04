@@ -8,4 +8,10 @@ authors:
 date-released: "2026-12-03"
 version: "0.1.0"
 license: "CC-BY-NC-4.0"
+doi: "10.5281/zenodo.24809467"
+repository-code: "https://github.com/ethanrjames3-afk/gaia-dr4-microlensing-check"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24809466"
+    description: "All versions (concept DOI)"
 keywords: ["Gaia DR4", "gravitational microlensing", "astrometric microlensing", "dark lenses", "primordial black holes", "reproduction", "null result"]

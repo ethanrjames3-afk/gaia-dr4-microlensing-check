@@ -1,6 +1,10 @@
 # Gaia DR4 microlensing: a re-check for dark heavy lenses with rules fixed in advance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24809466.svg)](https://doi.org/10.5281/zenodo.24809466)
+
 **Status: draft, not peer reviewed, machine-assisted, not checked by a human expert.** Read `PAPER.md` first.
+
+Archived on Zenodo: version 0.1.0 is [10.5281/zenodo.24809467](https://doi.org/10.5281/zenodo.24809467); the DOI [10.5281/zenodo.24809466](https://doi.org/10.5281/zenodo.24809466) always points to the latest version. Later commits in this repository may differ from the archived version.
 
 What this is: an independent re-check of the Gaia DR4 microlensing catalogue (`gaiadr4.vari_microlensing`, 1,360 events) for dark, heavy lenses, asking whether anything in it points to primordial black holes. It is **mostly a reproduction** of the Gaia consortium's own paper (arXiv:2612.04044) **plus a null result**. Nothing here is a detection or a confirmation of a black hole.
 
