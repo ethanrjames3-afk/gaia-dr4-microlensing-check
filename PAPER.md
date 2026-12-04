@@ -2,9 +2,11 @@
 
 **Ethan James**
 
-*Draft of 3 December 2026. Not peer reviewed. Machine-assisted: see "How this was made".*
+*Version 0.1.1, 4 December 2026 (first released 3 December 2026). Not peer reviewed. Machine-assisted: see "How this was made".*
 
-*Archived version 0.1.0: doi:10.5281/zenodo.24809467. Code and results: https://github.com/ethanrjames3-afk/gaia-dr4-microlensing-check*
+*Archived at doi:10.5281/zenodo.24809466 (all versions). Code and results: https://github.com/ethanrjames3-afk/gaia-dr4-microlensing-check*
+
+*Changed since 0.1.0: Section 2 now compares with the consortium's published table of 192 lens masses.*
 
 ## Summary
 
