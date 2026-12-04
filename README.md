@@ -12,6 +12,7 @@ Main points (details and caveats in `PAPER.md`):
 
 1. Under rules fixed in advance, no event reaches a black-hole or neutron-star mass tier, and the few events away from the Galactic plane show no heavy dark-lens signature. No limit on the primordial-black-hole fraction of dark matter is derived.
 2. The archive's Einstein-radius errors under-state the scatter (105 events have an unphysical negative value at three or more stated sigmas, against 380 positive), and most microlensing-parallax errors are stored as zero.
+   The consortium's own table of 192 masses confirms this: 65 rows have a zero parallax uncertainty, 99 have an Einstein radius below three stated sigmas, and only four pass a strict set of cuts, none of them in the black-hole or neutron-star class (added after the first release).
 3. Fourteen dark-lens candidates proposed from Gaia DR3 light curves are not confirmed by the DR4 astrometry (a low-power test).
 4. Exploratory: the consortium's strongest candidate, GaiaDR4-ULENS-0826, keeps its astrometric signal in three separately written refits (Einstein radius 4.6 ± 0.5 mas). It stays a dark-lens *candidate*: below 1.4 solar masses is not supported, above 3 solar masses is not established, and a control event is recovered at only two thirds of its known value.
 
@@ -39,6 +40,7 @@ python -I scripts/gaia_ml/fetch_catalogue.py            # three small tables fro
 python -I scripts/gaia_ml/synth_test.py                 # planted-case test of the catalogue pass (no real data)
 python -I scripts/gaia_ml/catalog_pass.py results/gaia_ml/prereg.json data/gaia_ml/raw/vari_microlensing_dr4.csv results/gaia_ml data/gaia_ml/raw/ml_alert_names.csv
 python -I scripts/gaia_ml/part_bc.py                    # earlier candidates and off-plane events
+python -I scripts/gaia_ml/compare_dpac_table.py         # needs the consortium's mass table from arXiv:2612.04044 (see the script header)
 python -I scripts/gaia_ml/epoch/download_all.py         # epoch astrometry and photometry for six sources (polite, one request at a time)
 python -I scripts/gaia_ml/lead/lead_epoch_check.py      # Einstein radii from epoch astrometry, second code
 python -I scripts/gaia_ml/lead/lead_phot_check.py 18 826

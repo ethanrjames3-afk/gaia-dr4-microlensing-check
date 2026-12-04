@@ -39,7 +39,15 @@ Our counts match DPAC's: 1,276 valid astrometric fits, 84 failed fits stored as 
 
 **Outcome.** With θ_E required at three rescaled sigmas and the other gates applied, 11 events pass, none of them into a black-hole or neutron-star tier. This is a narrow statement: 1,170 of the 1,360 rows have a zero π_E error and so could not enter any tier under the rules. Four of those pass every other gate with a point-estimate mass above 1.4 solar masses (`results/gaia_ml/heavy_but_piE_error_missing.csv`): #0094, #0203 (Gaia18ajt) and #0652, whose astrometric fits are poor (χ²/dof 12–24) and whose point masses (6–39 solar masses) carry no usable uncertainty, and #0826, refitted in Section 5.
 
-**DPAC's 11 black-hole-mass candidates, as archived.** Eight have both π_E errors stored as zero and two more have one; seven have θ_E below three stated sigmas; three fail our blending gate. Two (#0826, #0866) show θ_E above three rescaled sigmas. This describes the archive values only; we have not read DPAC's online mass table, and DPAC itself calls these classifications highly tentative.
+**DPAC's 11 black-hole-mass candidates, as archived.** Eight have both π_E errors stored as zero and two more have one; seven have θ_E below three stated sigmas; three fail our blending gate. Two (#0826, #0866) show θ_E above three rescaled sigmas. DPAC itself calls these classifications highly tentative.
+
+**DPAC's published table of 192 masses** (ancillary file of arXiv:2612.04044; read after our first release, so this comparison is outside the rules fixed in advance; `results/gaia_ml/partA_dpac_mass_table_summary.json`).
+
+- It reproduces: all 192 rows match the archive, the Einstein radii are the archive's level-3 values, and DPAC's median masses equal our point estimates θ_E/(κ π_E) (median ratio 1.000).
+- 65 of the 192 have a π_E uncertainty of zero in DPAC's own table (both archive components zero), so their quoted mass errors reflect θ_E alone and the selection cut π_E/σ > 1 is passed trivially. The table's ReadMe notes that some formal parallax uncertainties are zero in the input fit. A further 79 have one component at zero; 48 have neither.
+- 99 of the 192 have θ_E below three stated sigmas (55 below two); 21 reach three rescaled sigmas. 44 fail our blending gate.
+- By class: of the 11 black-hole-mass candidates, eight have zero π_E uncertainty in DPAC's table, seven have θ_E below three stated sigmas, and three are blended; of the 17 neutron-star-mass candidates, nine have zero π_E uncertainty and five have θ_E below three stated sigmas.
+- Requiring θ_E at three rescaled sigmas, our blend and fit gates, both archive π_E errors non-zero and π_E at three of DPAC's sigmas leaves four of the 192: #0018 (Gaia19bld, 0.91 against a published 1.13 solar masses), #0055 (0.14), #0088 (1.2) and #0116 (0.73). None is in the black-hole or neutron-star class.
 
 ## 3. Primordial-black-hole-specific checks
 
@@ -118,7 +126,7 @@ The frozen rule selected only the control and ULENS-035 for refitting. After rea
 ## 6. What was not done
 
 - No Gaia detection efficiency, hence no rate, optical depth or dark-matter-fraction limit.
-- Only six events were refitted from epoch data; the statements about DPAC's other candidates rest on archive values.
+- Only six events were refitted from epoch data; the statements about DPAC's other candidates rest on the archive values and DPAC's published mass table, not on refits.
 - Not tested for #0826: a binary source (orbital motion can mimic parallax), finite-source effects, a luminous-lens model, ground-based photometry of the 2016 peak, and high-resolution imaging, which could now separate lens and source (about 0.1–0.2 arcsec apart) and settle the blend question.
 - The cause of the control's shortfall.
 - Known issue in the shipped outputs: the first refit's "blend" mass interval for #0826 (`results/gaia_ml/epoch/mass_own.json`) used an unphysical blend fraction of 1.4 and should be ignored; its placebo p-values are conservative but uninformative because the real signal leaks into the shifted-time placebos.
