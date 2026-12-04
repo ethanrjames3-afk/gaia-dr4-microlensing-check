@@ -28,8 +28,9 @@ out = dict(n_rows=int(len(m)), all_matched_to_archive=bool(j.event_no.notna().al
            all_192=block(pd.Series(True, index=j.index)), **{k: block(pd.Series(cls == k, index=j.index)) for k in ("BH", "NS", "BD")})
 s = j[strict][["no", "source_id", "lens_mass_median_msun", "lens_mass_error_minus_msun", "lens_mass_error_plus_msun", "theta_e_mas", "theta_e_error_mas", "pi_e_median", "pi_e_error_minus", "pi_e_error_plus", "paczynski1_fs_g", "paczynski3_chi2_dof"]]
 out["strict_set"] = s.round(4).to_dict("records")
-t = j[["no", "source_id", "lens_mass_median_msun", "lens_mass_error_minus_msun", "lens_mass_error_plus_msun", "theta_e_mas", "theta_e_error_mas", "pi_e_median", "pi_e_error_minus", "pi_e_error_plus",
-       "paczynski2_parallax_north_error", "paczynski2_parallax_east_error", "paczynski1_fs_g", "gate_blend", "gate_fit", "theta_z_scaled"]].copy()
+# the consortium's own posterior columns are not copied into the output: join on source_id with their file to get them
+t = j[["no", "source_id", "paczynski2_parallax_north_error", "paczynski2_parallax_east_error", "paczynski1_fs_g", "gate_blend", "gate_fit", "theta_z_scaled"]].copy()
+t["dpac_piE_error_is_zero"] = (pe < 1e-4).to_numpy()
 t.insert(2, "dpac_class", cls); t["theta_over_stated_error"] = z; t["in_strict_set"] = strict
 t.to_csv("results/gaia_ml/partA_dpac_mass_table_comparison.csv", index=False)
 json.dump(out, open("results/gaia_ml/partA_dpac_mass_table_summary.json", "w"), indent=1)
