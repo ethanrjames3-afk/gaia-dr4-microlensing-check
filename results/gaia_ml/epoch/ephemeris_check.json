@@ -1,0 +1,98 @@
+{
+ "Gaia19bld": {
+  "factor_1.0": {
+   "rms_dpAL": 0.006371535398527263,
+   "max_dpAL": 0.013452624960311521,
+   "rms_dpAC": 0.003879996209627562,
+   "dtheta_template_only": -3.092727603437595e-05,
+   "dtheta_template_and_design": -9.59978808108275e-05
+  },
+  "factor_1.01": {
+   "rms_dpAL": 0.003986049077517402,
+   "max_dpAL": 0.008518853695555495,
+   "rms_dpAC": 0.003921571158851441,
+   "dtheta_template_only": -9.508290807946906e-05,
+   "dtheta_template_and_design": -0.00016012114615104878
+  }
+ },
+ "DPAC #0826": {
+  "factor_1.0": {
+   "rms_dpAL": 0.00559464274197645,
+   "max_dpAL": 0.011505868738487801,
+   "rms_dpAC": 0.0027769949856679466,
+   "dtheta_template_only": 0.00045016629398730856,
+   "dtheta_template_and_design": 0.002500138705701538
+  },
+  "factor_1.01": {
+   "rms_dpAL": 0.003705874886819817,
+   "max_dpAL": 0.006190118737806172,
+   "rms_dpAC": 0.002804315326715814,
+   "dtheta_template_only": -0.0005364006992429893,
+   "dtheta_template_and_design": 0.0015146270614510016
+  }
+ },
+ "DPAC #0866": {
+  "factor_1.0": {
+   "rms_dpAL": 0.0045535405106600845,
+   "max_dpAL": 0.01060874803745071,
+   "rms_dpAC": 0.0023307446428996992,
+   "dtheta_template_only": -0.00047820165418244187,
+   "dtheta_template_and_design": 9.852664128828792e-05
+  },
+  "factor_1.01": {
+   "rms_dpAL": 0.002501782548222632,
+   "max_dpAL": 0.004658876089066233,
+   "rms_dpAC": 0.0023619551457464143,
+   "dtheta_template_only": -0.00045341822410449595,
+   "dtheta_template_and_design": 0.00012344508385098152
+  }
+ },
+ "ULENS-073": {
+  "factor_1.0": {
+   "rms_dpAL": 0.004087008061942762,
+   "max_dpAL": 0.009547560483002204,
+   "rms_dpAC": 0.002164041117906853,
+   "dtheta_template_only": -3.357018587202276e-05,
+   "dtheta_template_and_design": 0.000282293195160932
+  },
+  "factor_1.01": {
+   "rms_dpAL": 0.0014848750272572874,
+   "max_dpAL": 0.0035305056021475156,
+   "rms_dpAC": 0.002158304896664121,
+   "dtheta_template_only": 1.1931557708066975e-05,
+   "dtheta_template_and_design": 0.00032770484478206185
+  }
+ },
+ "ULENS-088": {
+  "factor_1.0": {
+   "rms_dpAL": 0.0036372771209480566,
+   "max_dpAL": 0.009278889566436854,
+   "rms_dpAC": 0.002223488761307765,
+   "dtheta_template_only": -1.3104584928314011e-05,
+   "dtheta_template_and_design": -0.0003167784695001785
+  },
+  "factor_1.01": {
+   "rms_dpAL": 0.0015988835567280282,
+   "max_dpAL": 0.0034329213951522775,
+   "rms_dpAC": 0.002226603879949722,
+   "dtheta_template_only": 7.686962932851316e-06,
+   "dtheta_template_and_design": -0.00029598137014996695
+  }
+ },
+ "ULENS-035": {
+  "factor_1.0": {
+   "rms_dpAL": 0.004344889220510114,
+   "max_dpAL": 0.009248487623531254,
+   "rms_dpAC": 0.002329950894421647,
+   "dtheta_template_only": 1.2040649921774005e-05,
+   "dtheta_template_and_design": -0.0006672313315874145
+  },
+  "factor_1.01": {
+   "rms_dpAL": 0.0016753911683888183,
+   "max_dpAL": 0.0037466627916262207,
+   "rms_dpAC": 0.002329990750782705,
+   "dtheta_template_only": 1.6150310812923507e-05,
+   "dtheta_template_and_design": -0.0006633068827377464
+  }
+ }
+}

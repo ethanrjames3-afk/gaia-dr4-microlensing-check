@@ -1,0 +1,78 @@
+{
+ "title": "Gaia DR4 microlensing: dark heavy lenses and what they can say about primordial black holes",
+ "frozen_utc": "2026-12-04T00:00:00Z",
+ "frozen_before": "any value of the mass-related columns of gaiadr4.vari_microlensing was read by us. The table (1360 rows) had been downloaded and only its row count, column names and the list of alert names had been looked at.",
+ "already_known_when_frozen": [
+  "The DPAC paper (Wyrzykowski et al., arXiv:2612.04044) already derives lens masses for 192 events and names 11 black-hole, 17 neutron-star and 8 brown-dwarf candidates; a worker relayed that list with the 11 black-hole masses. So part A below is a REPRODUCTION, not a new search.",
+  "Second-hand: the catalogued Einstein radius of the control event Gaia19bld is about 0.52 mas against 0.765 mas from interferometry, i.e. low, as DPAC says it must be when the lens or a blend contributes light.",
+  "DPAC caveats: Einstein radii and masses are lower limits when there is blended light; formal errors are under-estimates and can be exactly zero; 84 failed fits are stored as zero; negative Einstein radii are unphysical; only the +/-u0 degeneracy was explored.",
+  "A Zenodo deposit (Paliwal, 3 Dec 2026) re-screened the table; a GitHub project (munimtechnologies/dark-lens-dr4) refitted epoch astrometry for a few named events and claimed no mass."
+ ],
+ "wording": {
+  "strongest_label": "dark-lens candidate in the black-hole mass range (catalogue-level, unvetted)",
+  "never": [
+   "detection of a primordial black hole",
+   "confirmed black hole",
+   "discovery"
+  ],
+  "note": "No single dark lens can be shown to be primordial rather than a stellar remnant. No limit on the primordial-black-hole fraction of dark matter is quoted, because that needs a detection efficiency for Gaia which we do not have. A null result is a valid outcome."
+ },
+ "catalogue_pass": {
+  "mass": "M = theta_E / (kappa * pi_E), kappa = 8.144 mas per solar mass, pi_E = hypot(north, east)",
+  "invalid_rows": "theta_E error <= 1e-6, or theta_E == 0 with chi2 == 0 (failed fit), or non-finite values: no theta_E test possible. pi_E component error <= 1e-6: 'pi_E error missing' - such a row can enter no mass tier and is listed separately with its point-estimate mass for information only.",
+  "theta_scatter": "theta_E / error is rescaled by the robust width (1.4826 MAD) of theta_E/error over all valid rows, if that width exceeds 1. Thresholds below are in rescaled units.",
+  "chi2_dof_floor": 3.0,
+  "chi2_dof_percentile": 90,
+  "fs_err_max": 0.3,
+  "fs_nsigma": 2.0,
+  "fs_min": 0.8,
+  "fs_max": 1.2,
+  "blend_gate": "level-1 blend factor fs_g (source share of baseline light) must be consistent with >= 0.8 and <= 1.2 at 2 sigma, with error <= 0.3 (an fs error of exactly zero is treated as 0.05). Levels 2 and 3 assume no blended light, so only then are theta_E and pi_E usable for a mass.",
+  "theta_nsigma": 3.0,
+  "murel_min_mas_yr": 0.3,
+  "murel_max_mas_yr": 30.0,
+  "piE_nsigma": 3.0,
+  "n_draws": 20000,
+  "parallax_zero_point_mas": -0.04,
+  "lens_parallax_gate": "84th percentile of theta_E*pi_E + source parallax (zero-point corrected) must be positive",
+  "bh_min_msun": 3.0,
+  "ns_min_msun": 1.4,
+  "tiers": "mass measured (pi_E at >= 3 sigma): 16th percentile of M above the tier floor. Lower limit only (pi_E below 3 sigma): M_min = (theta_E - 1.645 sigma') / (kappa * pi_E,95) above the tier floor, with pi_E,95 the 95th percentile of |pi_E| from the draws.",
+  "dpac_problem_events": "Events DPAC marks unusable for masses or as contaminants (#1280, #0834, #0996, #0809, #0683, #0991, #0006, #0021 and the binary Gaia16aye = #0060; numbers = rank in increasing paczynski0_g0) are flagged and cannot be listed as candidates.",
+  "chance": "Report the expected number of pure-noise rows above the theta_E threshold (Gaussian, from the number of rows passing the fit and blend gates) and the number at the mirror-image negative threshold. The flag_negative rule favours positive theta_E, so the mirror count under-states false positives.",
+  "too_many": "If more than 30 rows land in the black-hole tiers, treat it as a sign of systematics: give the count, list nothing individually.",
+  "problem_event_numbers": [
+   1280,
+   834,
+   996,
+   809,
+   683,
+   991,
+   6,
+   21,
+   60
+  ]
+ },
+ "part_A_reproduction": "Run the catalogue pass; compare the tiered rows with DPAC's 11 black-hole and 17 neutron-star candidates by source_id. Report agreement and differences. Label: reproduction.",
+ "part_B_test_of_earlier_candidates": {
+  "what": "The 14 Gaia DR3 dark-lens candidate events of Kruszynska et al. 2024 (A&A 692 A28, Table 4) were weighed from light curves plus Galactic priors; the paper tabulates a PREDICTED Einstein radius for each solution and prior. DR4 now gives an astrometric Einstein radius for the same events. Not found done elsewhere in our search.",
+  "list": "data/gaia_ml/lit/k24_table4.csv (parsed before any DR4 value was read): ULENS 025, 035, 069, 073, 088, 089, 097, 118, 142, 155, 270, 343, 353, 363.",
+  "match": "DR4 event within 1.0 arcsec of the published position.",
+  "prediction_interval": "lo = smallest (median - lower error) and hi = largest (median + upper error) of the published theta_E over all listed solutions and priors of that event.",
+  "verdicts": {
+   "not in DR4 table": "no DR4 microlensing row within 1 arcsec",
+   "no usable DR4 fit": "row invalid as defined above, fit gate failed, or a DPAC problem event",
+   "consistent": "[theta - 2 sigma', theta + 2 sigma'] overlaps [lo, hi]",
+   "below prediction": "theta + 2 sigma' < lo. If the blend gate is passed this is 'in tension with a dark unblended lens of the published mass and distance'; if the blend gate fails it is 'below, but blended light dilutes the signal: uninformative'.",
+   "above prediction": "theta - 2 sigma' > hi",
+   "astrometric signal present": "added when theta/sigma' >= 3"
+  },
+  "controls": "Gaia19bld: published theta_E 0.7650 +/- 0.0038 mas (Cassan et al. 2022, as quoted in the DPAC paper). Gaia16aye: 3.04 +/- 0.24 mas (binary lens, expected to fail). Report catalogue value and pull for each; these are known in advance to be imperfect and set how literally 'below prediction' may be read."
+ },
+ "part_C_primordial_specific": {
+  "C1_sky": "Halo lenses (the primordial-black-hole dark-matter case) would show up towards the Magellanic Clouds and at high Galactic latitude, where stellar lenses are rare. Count DR4 events within 8 deg of the LMC centre (80.89, -69.76), within 5 deg of the SMC centre (13.19, -72.83) and at |b| > 20 deg outside those; list them with their theta_E, pi_E and tier. No rate or dark-matter-fraction limit is derived.",
+  "C2_kinematics": "For rows in any tier with a measured mass: lens distance 1/pi_L, lens proper motion = source proper motion + mu_rel along the pi_E direction, and the lens's transverse speed relative to a disk object on a circular orbit (flat curve 233 km/s, R0 8.2 kpc, solar motion (11.1, 12.24+233, 7.25) km/s). Flag 'halo-like motion' if the 16th percentile of that speed exceeds 200 km/s. A flag is a pointer for follow-up only: a kicked stellar remnant would look the same."
+ },
+ "verification": "For the control Gaia19bld and for every event that ends as a black-hole-tier candidate not in DPAC's list, or as 'below prediction' / 'above prediction' in part B with the blend gate passed: refit the Einstein radius from DR4 epoch astrometry with separately written code (both u0 signs), first reproducing the catalogue value for the control. One archive query at a time.",
+ "changes": []
+}

@@ -1,0 +1,26 @@
+{
+ "n_rows": 1360,
+ "n_numeric_ok": 1276,
+ "theta_z_median": 1.393944118413994,
+ "theta_z_robust_width": 2.728029290154554,
+ "width_used": 2.728029290154554,
+ "chi2_dof_limits": [
+  3.0,
+  27.5302905
+ ],
+ "n_gate_fit": 1140,
+ "n_gate_blend": 854,
+ "n_theta_pos": 63,
+ "n_theta_neg_mirror": 15,
+ "expected_chance_gaussian": 1.152812919012102,
+ "n_after_mu": 26,
+ "n_pass_all_gates": 11,
+ "n_piE_measured_among_pass": 6,
+ "n_failed_fit": 84,
+ "n_theta_err_zero": 84,
+ "n_piE_err_missing": 1170,
+ "n_theta_negative": 298,
+ "n_heavy_but_piE_err_missing": 4,
+ "n_problem_events": 9,
+ "tiers": {}
+}

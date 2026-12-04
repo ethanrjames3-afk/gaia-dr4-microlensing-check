@@ -1,0 +1,22 @@
+{
+ "BH": {
+  "n": 11,
+  "piE_error_zero": 10,
+  "fail_blend_gate": 3,
+  "thetaE_formal_below_3sigma": 7,
+  "thetaE_formal_below_2sigma": 3,
+  "thetaE_rescaled_at_least_3": 2,
+  "pass_all_gates": 1,
+  "in_our_tiers": 0
+ },
+ "NS": {
+  "n": 17,
+  "piE_error_zero": 14,
+  "fail_blend_gate": 1,
+  "thetaE_formal_below_3sigma": 5,
+  "thetaE_formal_below_2sigma": 1,
+  "thetaE_rescaled_at_least_3": 3,
+  "pass_all_gates": 2,
+  "in_our_tiers": 0
+ }
+}

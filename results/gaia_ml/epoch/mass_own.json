@@ -1,0 +1,340 @@
+{
+ "Gaia19bld": {
+  "branch": "minus",
+  "combined_chi2": {
+   "plus": 338.2328262604466,
+   "minus": 185.73178904257685
+  },
+  "delta_chi2_combined_other_minus_chosen": 152.50103721786974,
+  "delta_chi2_phot_other_minus_chosen": 133.5465973342312,
+  "delta_chi2_astro_rescaled_other_minus_chosen": 18.954439883638596,
+  "theta": 0.4809784933222776,
+  "theta_err": 0.08729895873905909,
+  "theta_upper95": 0.6245852804480299,
+  "theta_other_branch": 0.2730594593708986,
+  "theta_other_branch_err": 0.07669716748130473,
+  "noblend_piE_source": "profile, 2-D Delta chi2 < 2.30 range of |pi_E|",
+  "noblend": {
+   "piE_abs": 0.07084277020573461,
+   "piE_1sigma": [
+    0.06929671815603596,
+    0.07257658736567844
+   ],
+   "piE_frac_err": 0.023148933900505406,
+   "mass_point": 0.8336665135942138,
+   "mass_q16_50_84": [
+    0.6827137354387183,
+    0.8328744701788233,
+    0.9851394352195373
+   ],
+   "mass_upper95": 1.0834329210478841,
+   "frac_theta_le_0": 0.0
+  },
+  "blend_piE_source": "profile, 2-D Delta chi2 < 2.30 range of |pi_E|",
+  "blend": {
+   "piE_abs": 0.06707349720825156,
+   "piE_1sigma": [
+    0.05998762295536266,
+    0.07542006774954926
+   ],
+   "piE_frac_err": 0.11504130123312,
+   "mass_point": 0.8805153705852272,
+   "mass_q16_50_84": [
+    0.6974355635218372,
+    0.8753577623462996,
+    1.073541912876984
+   ],
+   "mass_upper95": 1.2189100903779888,
+   "frac_theta_le_0": 0.0
+  },
+  "piE_measured": true,
+  "mass_reportable": true,
+  "noblend_marginal": {
+   "branch": "minus",
+   "theta_at_best": 0.4809784933222776,
+   "theta_err_at_best": 0.08729895873905909,
+   "fs": 1.0,
+   "theta_range_over_grid": [
+    0.4416754669011107,
+    0.5047947100362622
+   ],
+   "mass_q16_50_84": [
+    0.6746458021918906,
+    0.8305454576303986,
+    0.9904262895410478
+   ],
+   "mass_q2p5_97p5": [
+    0.5244365793353881,
+    1.1388490518889047
+   ],
+   "frac_mass_le_0": 0.0,
+   "note": "theta and pi_E varied jointly on the profile grid; tmax,u0,tE held at best"
+  },
+  "blend_marginal": {
+   "branch": "minus",
+   "theta_at_best": 0.4668372363318758,
+   "theta_err_at_best": 0.0860814903024254,
+   "fs": 1.01819764838724,
+   "theta_range_over_grid": [
+    0.2969544417762071,
+    0.5193931248444512
+   ],
+   "mass_q16_50_84": [
+    0.673885888852452,
+    0.8356944473956799,
+    0.9956902144462674
+   ],
+   "mass_q2p5_97p5": [
+    0.5233258981555302,
+    1.1617532701469018
+   ],
+   "frac_mass_le_0": 2.6603690929611127e-06,
+   "note": "theta and pi_E varied jointly on the profile grid; tmax,u0,tE held at best; blend: theta not corrected for dilution by the blend light"
+  }
+ },
+ "DPAC #0826": {
+  "branch": "minus",
+  "combined_chi2": {
+   "plus": 266.2647359555622,
+   "minus": 185.1280866606745
+  },
+  "delta_chi2_combined_other_minus_chosen": 81.13664929488766,
+  "delta_chi2_phot_other_minus_chosen": 3.638593750129232,
+  "delta_chi2_astro_rescaled_other_minus_chosen": 77.49805554475842,
+  "theta": 4.465886304052716,
+  "theta_err": 0.4598942145978071,
+  "theta_upper95": 5.222412287066108,
+  "theta_other_branch": 3.199822053126733,
+  "theta_other_branch_err": 0.4961703664146581,
+  "noblend_piE_source": "profile, 2-D Delta chi2 < 2.30 range of |pi_E|",
+  "noblend": {
+   "piE_abs": 0.1104835097281137,
+   "piE_1sigma": [
+    0.09249513642990402,
+    0.1267009484690537
+   ],
+   "piE_frac_err": 0.15480053142467123,
+   "mass_point": 4.963321816091064,
+   "mass_q16_50_84": [
+    4.179078064014351,
+    4.983349742151314,
+    6.074188540368216
+   ],
+   "mass_upper95": 7.025629307499865,
+   "frac_theta_le_0": 0.0
+  },
+  "blend_piE_source": "profile, 2-D Delta chi2 < 2.30 range of |pi_E|",
+  "blend": {
+   "piE_abs": 0.13552677103780586,
+   "piE_1sigma": [
+    0.08318404550665519,
+    0.1416257930908405
+   ],
+   "piE_frac_err": 0.21560960663588266,
+   "mass_point": 4.046176338096972,
+   "mass_q16_50_84": [
+    3.682178090760011,
+    4.323578602183467,
+    6.566964279476952
+   ],
+   "mass_upper95": 10.730217104256587,
+   "frac_theta_le_0": 0.0
+  },
+  "piE_measured": true,
+  "mass_reportable": true,
+  "noblend_marginal": {
+   "branch": "minus",
+   "theta_at_best": 4.465886304052716,
+   "theta_err_at_best": 0.4598942145978071,
+   "fs": 1.0,
+   "theta_range_over_grid": [
+    3.4147620178416016,
+    4.792323241664727
+   ],
+   "mass_q16_50_84": [
+    4.163640595445332,
+    4.8855978070692565,
+    5.75155769117658
+   ],
+   "mass_q2p5_97p5": [
+    3.5380356456788644,
+    6.841003790822164
+   ],
+   "frac_mass_le_0": 0.0,
+   "note": "theta and pi_E varied jointly on the profile grid; tmax,u0,tE held at best"
+  },
+  "blend_marginal": {
+   "branch": "minus",
+   "theta_at_best": 4.478659677682218,
+   "theta_err_at_best": 0.45560615930217147,
+   "fs": 1.3966662190827164,
+   "theta_range_over_grid": [
+    -0.34787081490436345,
+    4.676947603004488
+   ],
+   "mass_q16_50_84": [
+    3.5945058774769105,
+    4.410554476765382,
+    5.643566908974695
+   ],
+   "mass_q2p5_97p5": [
+    2.990312173969236,
+    7.477097927171386
+   ],
+   "frac_mass_le_0": 0.0009967447119846955,
+   "note": "theta and pi_E varied jointly on the profile grid; tmax,u0,tE held at best; blend: theta not corrected for dilution by the blend light"
+  }
+ },
+ "DPAC #0866": {
+  "branch": "minus",
+  "combined_chi2": {
+   "plus": 206.94679486186365,
+   "minus": 206.51055139305907
+  },
+  "delta_chi2_combined_other_minus_chosen": 0.43624346880457665,
+  "delta_chi2_phot_other_minus_chosen": -2.937823902806798,
+  "delta_chi2_astro_rescaled_other_minus_chosen": 3.3740673716113783,
+  "theta": 2.794604892415201,
+  "theta_err": 3.307060515237316,
+  "theta_upper95": 8.234719439980585,
+  "theta_other_branch": -2.4128956602506832,
+  "theta_other_branch_err": 3.8330500186741543,
+  "noblend_piE_source": "formal errors (profile was run for the other branch)",
+  "noblend": {
+   "piE_abs": 0.1371966120340107,
+   "piE_1sigma": [
+    0.11277076699748541,
+    0.16162245707053602
+   ],
+   "piE_frac_err": 0.17803533683812978,
+   "frac_theta_le_0": 0.20157000000000003
+  },
+  "blend_piE_source": "profile, 2-D Delta chi2 < 2.30 range of |pi_E|",
+  "blend": {
+   "piE_abs": 0.06350210915027818,
+   "piE_1sigma": [
+    0.027315031766672916,
+    0.10133546378518038
+   ],
+   "piE_frac_err": 0.5828186890874569,
+   "frac_theta_le_0": 0.19830000000000003
+  },
+  "piE_measured": true,
+  "mass_reportable": false,
+  "mass_note": "NOT reportable: P(theta<=0) = 0.20; use the theta_E upper limit instead; the mass is unbounded above"
+ },
+ "ULENS-073": {
+  "branch": "minus",
+  "combined_chi2": {
+   "plus": 96.349775499544,
+   "minus": 95.3508385846689
+  },
+  "delta_chi2_combined_other_minus_chosen": 0.9989369148750882,
+  "delta_chi2_phot_other_minus_chosen": 0.10197868967523505,
+  "delta_chi2_astro_rescaled_other_minus_chosen": 0.8969582251998492,
+  "theta": -0.41007567264414235,
+  "theta_err": 0.4170280694918753,
+  "theta_upper95": 0.2759355016699926,
+  "theta_other_branch": 0.11721950271906811,
+  "theta_other_branch_err": 0.4431204933189835,
+  "noblend_piE_source": "profile, 2-D Delta chi2 < 2.30 range of |pi_E|",
+  "noblend": {
+   "piE_abs": 0.07971515072980517,
+   "piE_1sigma": [
+    0.0162302616983299,
+    0.45698639717581135
+   ],
+   "piE_frac_err": 2.7645694164928956,
+   "frac_theta_le_0": 0.83981
+  },
+  "blend_piE_source": "profile, 2-D Delta chi2 < 2.30 range of |pi_E|",
+  "blend": {
+   "piE_abs": 0.1289184064951687,
+   "piE_1sigma": [
+    0.013404565444079312,
+    0.49025530590045674
+   ],
+   "piE_frac_err": 1.8494284618474854,
+   "frac_theta_le_0": 0.83727
+  },
+  "piE_measured": false,
+  "mass_reportable": false,
+  "mass_note": "NOT reportable: pi_E not measured by our photometry (dchi2 at pi_E=0 = 0.6); P(theta<=0) = 0.84; use the theta_E upper limit instead; the mass is unbounded above"
+ },
+ "ULENS-088": {
+  "branch": "minus",
+  "combined_chi2": {
+   "plus": 149.23566215839338,
+   "minus": 144.6725039298709
+  },
+  "delta_chi2_combined_other_minus_chosen": 4.563158228522468,
+  "delta_chi2_phot_other_minus_chosen": 1.9181054871847039,
+  "delta_chi2_astro_rescaled_other_minus_chosen": 2.6450527413378,
+  "theta": 0.8540821126607758,
+  "theta_err": 0.41274055588284825,
+  "theta_upper95": 1.5330403270880613,
+  "theta_other_branch": -0.5936752060565311,
+  "theta_other_branch_err": 0.4640168924354246,
+  "noblend_piE_source": "profile, 2-D Delta chi2 < 2.30 range of |pi_E|",
+  "noblend": {
+   "piE_abs": 0.08202455011636653,
+   "piE_1sigma": [
+    0.012037522606125518,
+    0.13840842041443854
+   ],
+   "piE_frac_err": 0.7703236264571599,
+   "frac_theta_le_0": 0.019580000000000042
+  },
+  "blend_piE_source": "formal errors (profile was run for the other branch)",
+  "blend": {
+   "piE_abs": 0.1928241910002263,
+   "piE_1sigma": [
+    0.04689354404045201,
+    0.3387548379600006
+   ],
+   "piE_frac_err": 0.7568067377998389,
+   "frac_theta_le_0": 0.01924999999999999
+  },
+  "piE_measured": false,
+  "mass_reportable": false,
+  "mass_note": "NOT reportable: pi_E not measured by our photometry (dchi2 at pi_E=0 = 2.9); P(theta<=0) = 0.02; use the theta_E upper limit instead; the mass is unbounded above"
+ },
+ "ULENS-035": {
+  "branch": "minus",
+  "combined_chi2": {
+   "plus": 128.58977596014122,
+   "minus": 127.91914040571507
+  },
+  "delta_chi2_combined_other_minus_chosen": 0.6706355544261555,
+  "delta_chi2_phot_other_minus_chosen": -0.004691589421724984,
+  "delta_chi2_astro_rescaled_other_minus_chosen": 0.6753271438478848,
+  "theta": -1.543782864196305,
+  "theta_err": 3.2977615377812834,
+  "theta_upper95": 3.8810348654539064,
+  "theta_other_branch": -0.5474539091441439,
+  "theta_other_branch_err": 3.100412348870985,
+  "noblend_piE_source": "formal errors (profile was run for the other branch)",
+  "noblend": {
+   "piE_abs": 0.1940009957449942,
+   "piE_1sigma": [
+    0.0001,
+    0.9966180363553575
+   ],
+   "piE_frac_err": 2.568332272029255,
+   "frac_theta_le_0": 0.68052
+  },
+  "blend_piE_source": "profile, 2-D Delta chi2 < 2.30 range of |pi_E|",
+  "blend": {
+   "piE_abs": 0.19091102283550307,
+   "piE_1sigma": [
+    0.028088142313130747,
+    0.9592806890520374
+   ],
+   "piE_frac_err": 2.4388129425645086,
+   "frac_theta_le_0": 0.68127
+  },
+  "piE_measured": false,
+  "mass_reportable": false,
+  "mass_note": "NOT reportable: pi_E not measured by our photometry (dchi2 at pi_E=0 = 2.6); P(theta<=0) = 0.68; use the theta_E upper limit instead; the mass is unbounded above"
+ }
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Gaia DR4 microlensing: a re-check for dark heavy lenses with rules fixed in advance"
+message: "Draft, not peer reviewed, machine-assisted. If you use this, cite it and the Gaia DR4 microlensing paper (arXiv:2612.04044)."
+type: software
+authors:
+  - family-names: "James"
+    given-names: "Ethan"
+date-released: "2026-12-03"
+version: "0.1.0"
+license: "CC-BY-NC-4.0"
+keywords: ["Gaia DR4", "gravitational microlensing", "astrometric microlensing", "dark lenses", "primordial black holes", "reproduction", "null result"]

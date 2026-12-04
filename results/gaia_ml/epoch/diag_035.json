@@ -1,0 +1,33 @@
+{
+ "n_blended_or_multipeak": 20,
+ "n_blended": 17,
+ "blended_scan_angles_deg": [
+  134.8,
+  134.8,
+  137.6,
+  137.6,
+  144.3,
+  144.6,
+  144.6,
+  314.6,
+  314.7,
+  314.8,
+  314.9,
+  315.1,
+  316.2,
+  324.3,
+  324.5,
+  325.1,
+  333.2
+ ],
+ "constant_offset_fit_to_blended_resid_mas_NOT_A_POSITION": {
+  "note": "a single fixed sky offset does not describe the flagged residuals (sign changes between psi 315 and 324 deg); kept only as a fit statistic",
+  "dN": 1.855134023838626,
+  "dE": 3.4440564333645303,
+  "amp": 3.911910909338721,
+  "pa_deg": 61.69096385483895
+ },
+ "rms_resid_blended_mas": 1.5241895786270176,
+ "rms_resid_clean_mas": 0.33512185315533355,
+ "median_sig_mas": 0.14770128998452386
+}

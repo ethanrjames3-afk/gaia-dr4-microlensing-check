@@ -1,0 +1,2 @@
+# keep the frozen rules byte-identical so the checksums hold
+results/gaia_ml/prereg*.json -text

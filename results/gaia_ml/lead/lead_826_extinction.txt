@@ -1,0 +1,4 @@
+SELECT healpix_id, optimum_hpx_level, a0_median, a0_uncertainty, num_tracers_used, a0_mean FROM gaiadr4.total_galactic_extinction_map_opt WHERE (optimum_hpx_level=6 AND healpix_id=32054) OR (optimum_hpx_level=7 AND healpix_id=128218) OR (optimum_hpx_level=8 AND healpix_id=512874) OR (optimum_hpx_level=9 AND healpix_id=2051497)
+healpix_id,optimum_hpx_level,a0_median,a0_uncertainty,num_tracers_used,a0_mean
+2051497,9,1.566,0.0372,36,1.5689
+512874,8,0.2023,0.023,10,0.2146

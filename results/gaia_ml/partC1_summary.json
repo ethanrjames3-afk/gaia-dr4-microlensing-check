@@ -1,0 +1,9 @@
+{
+ "n_total": 1360,
+ "n_LMC": 2,
+ "n_SMC": 0,
+ "n_high_latitude": 6,
+ "n_abs_b_lt_5": 1028,
+ "n_abs_b_5_20": 323,
+ "n_offplane_with_theta_signal": 0
+}

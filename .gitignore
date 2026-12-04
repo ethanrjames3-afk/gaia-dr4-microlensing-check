@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Gaia data are downloaded by the scripts and are not redistributed here
+data/gaia_ml/raw/
+data/gaia_ml/epoch/
+synth_out/

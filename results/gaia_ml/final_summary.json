@@ -1,0 +1,549 @@
+{
+ "utc": "2026-12-04T02:30:00Z",
+ "headline": "No sign of primordial black holes found in Gaia DR4 microlensing. Under the frozen rules no event reaches a black-hole or neutron-star tier. An EXPLORATORY re-check of ESA's top candidate (#0826) with three separately written codes reproduces its Einstein radius (4.6 +/- 0.5 mas). It stays a dark-lens candidate: a lens below 1.4 Msun is not supported in any variant tested, but above 3 Msun is not established (harsh error or offset-blend assumptions allow it), and the control event is recovered at two thirds of its known Einstein radius for reasons not identified.",
+ "partA": {
+  "BH": {
+   "n": 11,
+   "piE_error_zero": 10,
+   "fail_blend_gate": 3,
+   "thetaE_formal_below_3sigma": 7,
+   "thetaE_formal_below_2sigma": 3,
+   "thetaE_rescaled_at_least_3": 2,
+   "pass_all_gates": 1,
+   "in_our_tiers": 0
+  },
+  "NS": {
+   "n": 17,
+   "piE_error_zero": 14,
+   "fail_blend_gate": 1,
+   "thetaE_formal_below_3sigma": 5,
+   "thetaE_formal_below_2sigma": 1,
+   "thetaE_rescaled_at_least_3": 3,
+   "pass_all_gates": 2,
+   "in_our_tiers": 0
+  }
+ },
+ "catalogue_pass": {
+  "n_rows": 1360,
+  "n_numeric_ok": 1276,
+  "theta_z_median": 1.393944118413994,
+  "theta_z_robust_width": 2.728029290154554,
+  "width_used": 2.728029290154554,
+  "chi2_dof_limits": [
+   3.0,
+   27.5302905
+  ],
+  "n_gate_fit": 1140,
+  "n_gate_blend": 854,
+  "n_theta_pos": 63,
+  "n_theta_neg_mirror": 15,
+  "expected_chance_gaussian": 1.152812919012102,
+  "n_after_mu": 26,
+  "n_pass_all_gates": 11,
+  "n_piE_measured_among_pass": 6,
+  "n_failed_fit": 84,
+  "n_theta_err_zero": 84,
+  "n_piE_err_missing": 1170,
+  "n_theta_negative": 298,
+  "n_heavy_but_piE_err_missing": 4,
+  "n_problem_events": 9,
+  "tiers": {}
+ },
+ "partC1": {
+  "n_total": 1360,
+  "n_LMC": 2,
+  "n_SMC": 0,
+  "n_high_latitude": 6,
+  "n_abs_b_lt_5": 1028,
+  "n_abs_b_5_20": 323,
+  "n_offplane_with_theta_signal": 0
+ },
+ "partB_verdicts": [
+  {
+   "ulens": 25,
+   "event_no": 109.0,
+   "thetaE_pred_lo": 1.0599999999999998,
+   "thetaE_pred_hi": 8.28,
+   "thetaE_dr4": 0.63132226,
+   "thetaE_err_formal": 0.17185843,
+   "thetaE_err_rescaled": 0.4688348307999761,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 35,
+   "event_no": 155.0,
+   "thetaE_pred_lo": 0.97,
+   "thetaE_pred_hi": 3.9699999999999998,
+   "thetaE_dr4": -1.6212313,
+   "thetaE_err_formal": 0.34561837,
+   "thetaE_err_rescaled": 0.942857036575474,
+   "verdict": "below prediction: in tension with a dark unblended lens of the published mass and distance"
+  },
+  {
+   "ulens": 69,
+   "event_no": 282.0,
+   "thetaE_pred_lo": 1.01,
+   "thetaE_pred_hi": 3.9499999999999997,
+   "thetaE_dr4": 3.3829572,
+   "thetaE_err_formal": 0.25079527,
+   "thetaE_err_rescaled": 0.6841768423922198,
+   "verdict": "no usable DR4 fit"
+  },
+  {
+   "ulens": 73,
+   "event_no": 298.0,
+   "thetaE_pred_lo": 1.3699999999999997,
+   "thetaE_pred_hi": 3.11,
+   "thetaE_dr4": 0.16518393,
+   "thetaE_err_formal": 0.27389923,
+   "thetaE_err_rescaled": 0.7472051219907789,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 88,
+   "event_no": 361.0,
+   "thetaE_pred_lo": 1.38,
+   "thetaE_pred_hi": 3.5300000000000002,
+   "thetaE_dr4": 0.8170502,
+   "thetaE_err_formal": 0.28240553,
+   "thetaE_err_rescaled": 0.7704105575416207,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 89,
+   "event_no": 368.0,
+   "thetaE_pred_lo": 0.26,
+   "thetaE_pred_hi": 5.09,
+   "thetaE_dr4": 0.88095284,
+   "thetaE_err_formal": 0.30815536,
+   "thetaE_err_rescaled": 0.840656847998121,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 97,
+   "event_no": 385.0,
+   "thetaE_pred_lo": 0.36999999999999994,
+   "thetaE_pred_hi": 1.82,
+   "thetaE_dr4": 1.7211537,
+   "thetaE_err_formal": 0.22572921,
+   "thetaE_err_rescaled": 0.6157958965234482,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 118,
+   "event_no": 485.0,
+   "thetaE_pred_lo": 0.76,
+   "thetaE_pred_hi": 6.37,
+   "thetaE_dr4": 1.680465,
+   "thetaE_err_formal": 0.37411937,
+   "thetaE_err_rescaled": 1.020608599374169,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 142,
+   "event_no": 613.0,
+   "thetaE_pred_lo": 0.37999999999999995,
+   "thetaE_pred_hi": 10.06,
+   "thetaE_dr4": -1.8523086,
+   "thetaE_err_formal": 0.4992073,
+   "thetaE_err_rescaled": 1.3618521362589715,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 155,
+   "event_no": 660.0,
+   "thetaE_pred_lo": 1.08,
+   "thetaE_pred_hi": 2.24,
+   "thetaE_dr4": 0.5266239,
+   "thetaE_err_formal": 0.7231645,
+   "thetaE_err_rescaled": 1.972813937599973,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 270,
+   "event_no": 1099.0,
+   "thetaE_pred_lo": 0.16,
+   "thetaE_pred_hi": 4.0600000000000005,
+   "thetaE_dr4": 0.4680941,
+   "thetaE_err_formal": 0.9125344,
+   "thetaE_err_rescaled": 2.489420571473612,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 343,
+   "event_no": 1316.0,
+   "thetaE_pred_lo": 0.7,
+   "thetaE_pred_hi": 3.3499999999999996,
+   "thetaE_dr4": -2.5394554,
+   "thetaE_err_formal": 2.401745,
+   "thetaE_err_rescaled": 6.552030707482249,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 353,
+   "event_no": 1343.0,
+   "thetaE_pred_lo": 1.88,
+   "thetaE_pred_hi": 7.779999999999999,
+   "thetaE_dr4": 0.8972211,
+   "thetaE_err_formal": 1.7752224,
+   "thetaE_err_rescaled": 4.842858703738464,
+   "verdict": "consistent"
+  },
+  {
+   "ulens": 363,
+   "event_no": NaN,
+   "thetaE_pred_lo": 0.5300000000000001,
+   "thetaE_pred_hi": 5.34,
+   "thetaE_dr4": NaN,
+   "thetaE_err_formal": NaN,
+   "thetaE_err_rescaled": NaN,
+   "verdict": "not in DR4 table"
+  }
+ ],
+ "lead_refit_theta": [
+  {
+   "what": "Gaia19bld (control)",
+   "n_transits": 95,
+   "theta": 0.5064154826852176,
+   "theta_err": 0.06441761098054762,
+   "chi2_dof": 1.4458669032389824,
+   "cat_theta": 0.52132344,
+   "cat_err": 0.061200786
+  },
+  {
+   "what": "DPAC #0866",
+   "n_transits": 95,
+   "theta": 3.8066738365824007,
+   "theta_err": 0.4195389321459431,
+   "chi2_dof": 2.602495437834123,
+   "cat_theta": 4.1520844,
+   "cat_err": 0.39506456
+  },
+  {
+   "what": "K24 ULENS-088",
+   "n_transits": 76,
+   "theta": 1.0072558891546144,
+   "theta_err": 0.2931902223710621,
+   "chi2_dof": 1.51506762371502,
+   "cat_theta": 0.8170502,
+   "cat_err": 0.28240553
+  },
+  {
+   "what": "K24 ULENS-073",
+   "n_transits": 51,
+   "theta": 0.5034971239629971,
+   "theta_err": 0.27628233044585165,
+   "chi2_dof": 2.0063482819097582,
+   "cat_theta": 0.16518393,
+   "cat_err": 0.27389923
+  },
+  {
+   "what": "K24 ULENS-035",
+   "n_transits": 52,
+   "theta": -0.1976384350579501,
+   "theta_err": 0.38017253338741464,
+   "chi2_dof": 4.888289342258429,
+   "cat_theta": -1.6212313,
+   "cat_err": 0.34561837
+  },
+  {
+   "what": "DPAC #0826",
+   "n_transits": 94,
+   "theta": 4.642690717498679,
+   "theta_err": 0.37700236797177544,
+   "chi2_dof": 0.9157871647643894,
+   "cat_theta": 4.7112346,
+   "cat_err": 0.35933426
+  }
+ ],
+ "lead_phot": {
+  "18": {
+   "n_phot": 95,
+   "n_phot_dropped_far_from_astrometric_transit": 7,
+   "error_rescale": 1.0,
+   "fits": {
+    "u0+_noblend": {
+     "chi2_rescaled": 61.040538579804796,
+     "t0": 3488.573153598936,
+     "u0": -0.042546274981020385,
+     "tE": 102.79913148340158,
+     "piN": -0.028410016877142247,
+     "piN_err": 0.005322294780497189,
+     "piE": -0.06481083059549819,
+     "piE_err": 0.00345636475575454,
+     "pi_abs": 0.07076420579246172,
+     "fs": 1.0,
+     "fs_err": 0.0
+    },
+    "u0+_blend": {
+     "chi2_rescaled": 60.96707367139733,
+     "t0": 3488.52395954599,
+     "u0": -0.050634198388782754,
+     "tE": 103.24892876552389,
+     "piN": -0.032268911963300666,
+     "piN_err": 0.01580652769148717,
+     "piE": -0.06614687622941988,
+     "piE_err": 0.006201195828089165,
+     "pi_abs": 0.07359817874244878,
+     "fs": 0.9852894350888167,
+     "fs_err": 0.05665531312724566
+    },
+    "u0-_noblend": {
+     "chi2_rescaled": 61.04053857980326,
+     "t0": 3488.573153708064,
+     "u0": -0.042546264367571925,
+     "tE": 102.7991312110575,
+     "piN": -0.028410018787749892,
+     "piN_err": 0.005322294789915192,
+     "piE": -0.0648108323255329,
+     "piE_err": 0.003456365557692095,
+     "pi_abs": 0.07076420814400909,
+     "fs": 1.0,
+     "fs_err": 0.0
+    },
+    "u0-_blend": {
+     "chi2_rescaled": 60.96707362171982,
+     "t0": 3488.5239203995898,
+     "u0": -0.05064021337114244,
+     "tE": 103.24908707171893,
+     "piN": -0.03226973801991864,
+     "piN_err": 0.01580706353973799,
+     "piE": -0.06614712320968136,
+     "piE_err": 0.006202014537362656,
+     "pi_abs": 0.07359876290258519,
+     "fs": 0.9852856783470237,
+     "fs_err": 0.056655399064133895
+    }
+   },
+   "joint": {
+    "pref": "u0-",
+    "pi_abs_16_50_84": [
+     0.06640819519987647,
+     0.07071730726790615,
+     0.07528614288154302
+    ],
+    "theta_16_50_84": [
+     0.4083002849037225,
+     0.48354506891656535,
+     0.5683587318141406
+    ],
+    "frac_theta_positive": 1.0,
+    "mass_16_50_84": [
+     0.7179467087384551,
+     0.8422096657840545,
+     0.9814287019630905
+    ],
+    "mass_2p5_97p5": [
+     0.614812610721198,
+     1.1094598187413378
+    ]
+   }
+  },
+  "826": {
+   "n_phot": 94,
+   "n_phot_dropped_far_from_astrometric_transit": 5,
+   "error_rescale": 1.0,
+   "fits": {
+    "u0+_noblend": {
+     "chi2_rescaled": 72.10767988663838,
+     "t0": 2418.097200767505,
+     "u0": 0.5763740386863844,
+     "tE": 102.81410514974176,
+     "piN": 0.012509098067520628,
+     "piN_err": 0.06262726716524508,
+     "piE": -0.17411645753237343,
+     "piE_err": 0.02527721817670413,
+     "pi_abs": 0.1745652265432198,
+     "fs": 1.0,
+     "fs_err": 0.0
+    },
+    "u0+_blend": {
+     "chi2_rescaled": 64.99664671815098,
+     "t0": 2426.6972062969694,
+     "u0": 6.489376274788369,
+     "tE": 12.877876509977215,
+     "piN": -1.7132481679846103,
+     "piN_err": 22.27965504748241,
+     "piE": -1.6604634511843939,
+     "piE_err": 20.415724333800604,
+     "pi_abs": 2.385866332765063,
+     "fs": 1986.9383889949438,
+     "fs_err": 98838.59043472896
+    },
+    "u0-_noblend": {
+     "chi2_rescaled": 69.28143435890897,
+     "t0": 2429.9489004836955,
+     "u0": -0.6887500680994382,
+     "tE": 104.70662061393271,
+     "piN": 0.02405351417678177,
+     "piN_err": 0.022133633093374912,
+     "piE": -0.10632974535887846,
+     "piE_err": 0.016756598768984304,
+     "pi_abs": 0.10901644964103617,
+     "fs": 1.0,
+     "fs_err": 0.0
+    },
+    "u0-_blend": {
+     "chi2_rescaled": 69.05031984453414,
+     "t0": 2430.462755887868,
+     "u0": -0.8417239650440627,
+     "tE": 95.4629992023672,
+     "piN": 0.012464066602617396,
+     "piN_err": 0.0368188469194847,
+     "piE": -0.1324164111613777,
+     "piE_err": 0.06465466592670123,
+     "pi_abs": 0.13300172518104234,
+     "fs": 1.3918523215527516,
+     "fs_err": 1.1138163311234517
+    }
+   },
+   "joint": {
+    "pref": "u0-",
+    "pi_abs_16_50_84": [
+     0.09766378261245921,
+     0.11092802948909353,
+     0.12538806650914072
+    ],
+    "theta_16_50_84": [
+     4.0609612190973365,
+     4.508707122666024,
+     4.942212854241051
+    ],
+    "frac_theta_positive": 1.0,
+    "mass_16_50_84": [
+     4.297948629650593,
+     4.959615749877637,
+     5.7887988252886196
+    ],
+    "mass_2p5_97p5": [
+     3.8446249226260645,
+     6.957199344286842
+    ]
+   }
+  }
+ },
+ "lead_826": {
+  "n": 94,
+  "chi2_no_parallax": 110.39146446671252,
+  "chi2_with_parallax": 69.28143435891796,
+  "delta_chi2": 41.11003010779456,
+  "no_parallax": {
+   "t0": 2419.721287679321,
+   "u0": 0.659293347967568,
+   "tE": 92.8603322232457
+  },
+  "peak_amplification": 1.698391568250488,
+  "l": 47.54345920813073,
+  "b": 8.826060756447362,
+  "G_baseline": 18.514872,
+  "bp_rp": 1.6779442,
+  "frac_valid": 1.0,
+  "DL_kpc": [
+   1.0423151453847879,
+   1.2142980785888067,
+   1.446480869113513
+  ],
+  "mass": [
+   4.188844976543097,
+   4.98605740558152,
+   6.022528862371573
+  ],
+  "mu_rel_mas_yr": [
+   14.213164779625146,
+   15.73248059379856,
+   17.266419242868047
+  ],
+  "mu_lens_E_N": [
+   -17.59360644850004,
+   -4.238589931685255
+  ],
+  "v_transverse_heliocentric_kms": [
+   89.11917344156294,
+   105.31331206575956,
+   126.32307639098926
+  ],
+  "v_relative_to_circular_disk_orbit_kms": [
+   86.09817726431913,
+   99.66247493135103,
+   117.49639484388167
+  ],
+  "G_of_main_sequence_star_no_extinction": {
+   "1.0 Msun": 15.221626539117164,
+   "3.8 Msun": 11.129726770732765,
+   "5.0 Msun": 10.474201528277117
+  }
+ },
+ "lead_826_chroma": {
+  "bp_minus_rp_near_peak": [
+   1.186361066362057,
+   0.03339466420733145,
+   8
+  ],
+  "bp_minus_rp_baseline": [
+   1.1589105342167427,
+   0.020074502307338288,
+   57
+  ],
+  "g_brightening_mag": -0.600495632713584,
+  "bp_brightening_mag": -0.5629032400287155,
+  "rp_brightening_mag": -0.5923421019689912,
+  "colour_change_mag": 0.027450532145314233,
+  "colour_change_err": 0.03896394795715335
+ },
+ "worker_summary_file": "results/gaia_ml/epoch/summary.json",
+ "exploratory": "The refits of ULENS-073, ULENS-088, #0826 and #0866 were added after the catalogue pass was read (see prereg.json changes).",
+ "lead_826_joint": {
+  "best": {
+   "pi": 0.11,
+   "sign": -1,
+   "fs_free": true,
+   "chi2_phot": 70.49192281037564,
+   "chi2_ast": 76.72782598663865,
+   "chi2_tot": 147.21974879701423,
+   "t0": 2428.521168025708,
+   "u0": -0.7053876933566089,
+   "tE": 108.00265179567658,
+   "piN": 0.0004521865284815534,
+   "piE": -0.1099990705749074,
+   "fs": 0.9999999999999911,
+   "theta": 4.800571392489314,
+   "theta_err": 0.3849527248902877,
+   "mass": 5.358737489383499,
+   "dchi2": 0.0
+  },
+  "u0_plus_branch_min_dchi2": 78.71047987787688,
+  "mass_range_dchi2_le_4": [
+   4.545820833415239,
+   8.63726143050254
+  ],
+  "mass_range_dchi2_le_9": [
+   3.945235861889921,
+   12.273034701491508
+  ],
+  "dchi2_at_piE_0p185_3Msun": 30.591560529453915,
+  "file": "results/gaia_ml/lead/lead_826_joint.csv"
+ },
+ "corrections_and_caveats": [
+  "Zero pi_E errors among ESA's 11 black-hole candidates: 8 have BOTH components' errors stored as zero, 2 have one component zero (#0826 north, #0559 east), 1 has neither (#0866). Among the 17 neutron-star candidates: 9 both, 5 one, 3 neither. Whole table: 864 both, 306 one, 190 neither.",
+  "ULENS-035: the frozen part-B rule returns \"below prediction: in tension\", but the refits show the negative catalogue value is a crowding artefact (22 transits flagged blended or multi-peak; without them theta_E = -0.15 +/- 0.37 (worker), -0.20 +/- 0.38 (lead)). Read it as \"no usable measurement\", not as tension.",
+  "ULENS-073: not confirmed. 95 percent upper limit 1.18 mas against a predicted 1-sigma range of 1.37-3.11 mas; a shortfall like the control's (35 percent) would lift the limit to about 1.8 mas, so this is not a contradiction.",
+  "Control Gaia19bld: catalogue 0.52 and both refits 0.49-0.51 mas against 0.755-0.765 mas published (Rybicki et al. 2022 from finite-source effects; interferometric value as quoted in the DPAC paper). The published blend fraction is consistent with no blend, and in the Gaia photometry a blend large enough to close the gap costs a chi-squared of several thousand, so blended light does not explain the 35 percent shortfall. Cause unknown: carry about 35 percent systematic on every Gaia Einstein radius here. Gaia-only pi_E 0.071 against 0.0823 published; Gaia-only mass 0.84 against 1.13 published.",
+  "Negative catalogue Einstein radii (298 rows; 105 at -3 formal sigma or beyond) are unreliable fits; a wrong pi_E direction also flips the sign, so they are not all pure noise.",
+  "#0826 vetting: brightening is the same in BP and RP within errors (colour change 0.03 +/- 0.04 mag); no Gaia science alert; SIMBAD lookup failed (service returned 404), so no literature cross-check by position was done. The lens velocity (about 100 km/s relative to disk rotation) is outside the frozen C2 rule and exploratory; it is below the 200 km/s halo-like flag."
+ ],
+ "validation_2026-12-04": {
+  "control": "Gaia19bld theta_E stays 0.50-0.52 mas for pi_E from 0.07 to 0.10 and when transits within 30 d of peak are dropped (results/gaia_ml/lead/joint_18_*.json); a third code gives 0.494 +/- 0.061 (results/gaia_ml/redteam). Shortfall is astrometric and unexplained.",
+  "mass_0826": "Lead joint profile: 4.5-8.6 (errors matched to scatter), 4.0-20.6 with photometric errors x3; leave-one-visit-out 5.0-5.6. Reviewer's finer profile: 95 percent 4.1-6.8 (stated errors, no blend); 3.3-15.9 (photometric errors x3); 3.4-9.3 with an offset blend within 50 mas; down to 2.0-2.3 with blend plus harsh errors. Delta chi2 at 1.4 Msun >= 9.7 in every variant; at 3 Msun between 0.3 and 21.",
+  "vetting": "SIMBAD (Harvard mirror) lists only the Gaia source; DR4 extinction map A0 1.57 (level 9) and 0.20 (level 8) on the sightline; colour-based upper bound about 2.2 mag.",
+  "reviewer_findings_on_lead_code": "Lead's blend model keeps the blend on the source and uses an undiluted shift, so it misses the offset-blend family; its mass intervals come from a coarse grid. Worker's 'blend' mass interval used an unphysical fs of 1.4. Worker's placebo leaks the real signal (conservative, uninformative). No bug found that inflates theta_E.",
+  "not_done": [
+   "binary-source (xallarap) and finite-source models",
+   "luminous-lens model",
+   "ground-based photometry of the 2016 peak",
+   "high-resolution imaging",
+   "cause of the control shortfall",
+   "refits of DPAC's other candidates"
+  ]
+ },
+ "heavy_but_piE_error_missing": "4 rows pass every gate except that a pi_E error is zero and have point masses above 1.4 Msun: #0094, #0203, #0652 (astrometric chi2/dof 12-24) and #0826; file heavy_but_piE_error_missing.csv. 1,170 of 1,360 rows could not enter any tier for that reason."
+}

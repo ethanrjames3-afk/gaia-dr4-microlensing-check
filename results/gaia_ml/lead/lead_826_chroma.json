@@ -1,0 +1,17 @@
+{
+ "bp_minus_rp_near_peak": [
+  1.186361066362057,
+  0.03339466420733145,
+  8
+ ],
+ "bp_minus_rp_baseline": [
+  1.1589105342167427,
+  0.020074502307338288,
+  57
+ ],
+ "g_brightening_mag": -0.600495632713584,
+ "bp_brightening_mag": -0.5629032400287155,
+ "rp_brightening_mag": -0.5923421019689912,
+ "colour_change_mag": 0.027450532145314233,
+ "colour_change_err": 0.03896394795715335
+}
