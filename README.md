@@ -6,7 +6,7 @@
 
 Archived on Zenodo: the DOI [10.5281/zenodo.24809466](https://doi.org/10.5281/zenodo.24809466) always points to the latest version (the first release, 0.1.0, is [10.5281/zenodo.24809467](https://doi.org/10.5281/zenodo.24809467)). Later commits in this repository may differ from the archived versions.
 
-**Changes in 0.1.2:** eight candidate explanations for the control event's low Einstein radius were tested against the raw epoch astrometry, including a placebo test on 24 comparison stars in the same scans. None accounts for the shortfall, which stays unexplained; a brightness-dependent along-scan offset that differs between Gaia's two fields of view is seen but does not move the Einstein radius (`PAPER.md`, Section 5; `results/gaia_ml/control/`).
+**Changes in 0.1.2:** eight candidate explanations for the control event's low Einstein radius were tested against the raw epoch astrometry, including a placebo test on 24 comparison stars in the same scans. None accounts for the shortfall, which stays unexplained; a term that follows the brightening with a different coefficient in each of Gaia's two fields of view is formally significant, is partly shared with the comparison stars and so is not established as a brightness effect, and does not move the Einstein radius (`PAPER.md`, Section 5; `results/gaia_ml/control/`).
 
 **Changes in 0.1.1:** comparison with the consortium's published table of 192 lens masses, which had not been read for 0.1.0 (`PAPER.md`, Section 2).
 
@@ -51,12 +51,14 @@ python -I scripts/gaia_ml/lead/lead_epoch_check.py      # Einstein radii from ep
 python -I scripts/gaia_ml/lead/lead_phot_check.py 18 826
 python -I scripts/gaia_ml/lead/lead_joint.py 826 base   # joint mass profile; see --help for the validation variants
 python -I scripts/gaia_ml/lead/lead_control_tests.py 18 # control tests: blend, brightness term, fixed proper motion, projection, jitter
+python -I scripts/gaia_ml/lead/lead_control_tests.py 826 # the same tests on #0826
 python -I scripts/gaia_ml/lead/lead_control_where.py    # where in time the control's information sits
 python -I scripts/gaia_ml/lead/fetch_comparison.py 24   # epoch astrometry for 24 comparison stars (one request at a time)
 python -I scripts/gaia_ml/lead/lead_control_placebo.py  # placebo and common-mode tests
 python -I scripts/gaia_ml/lead/lead_control_splits.py   # field-of-view and scan-direction splits
 python -I scripts/gaia_ml/lead/lead_control_fov_placebo.py
 python -I scripts/gaia_ml/lead/lead_control_fovmag.py   # brightness term per field of view
+python -I scripts/gaia_ml/lead/lead_control_fovmag_placebo.py   # the same term in the comparison stars, and after common-mode subtraction
 ```
 
 The control tests were run in the working folder, where the epoch files sit under `data/gaia_ml/epoch/raw/` and `data/gaia_ml/control_comp/`; they were not re-run from a clean copy.
