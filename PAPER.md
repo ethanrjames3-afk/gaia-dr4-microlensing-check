@@ -2,11 +2,11 @@
 
 **Ethan James**
 
-*Version 0.1.1, 4 December 2026 (first released 3 December 2026). Not peer reviewed. Machine-assisted: see "How this was made".*
+*Version 0.1.2, 4 December 2026 (first released 3 December 2026). Not peer reviewed. Machine-assisted: see "How this was made".*
 
 *Archived at doi:10.5281/zenodo.24809466 (all versions). Code and results: https://github.com/ethanrjames3-afk/gaia-dr4-microlensing-check*
 
-*Changed since 0.1.0: Section 2 now compares with the consortium's published table of 192 lens masses.*
+*Changed since 0.1.0: Section 2 now compares with the consortium's published table of 192 lens masses (0.1.1); Section 5 now tests eight candidate explanations for the control event's low Einstein radius, none of which accounts for it (0.1.2).*
 
 ## Summary
 
@@ -108,7 +108,7 @@ The frozen rule selected only the control and ULENS-035 for refitting. After rea
 | Errors too small while the star was bright | Extra noise on brightened transits, or on all | 0.48-0.49 mas; still 3.4-3.7 sigma low |
 | An instrument effect in one field of view | Separate Einstein radius per field of view | 0.65 ± 0.09 and 0.36 ± 0.08 mas, but comparison stars show per-field differences of the same size (0.19 mas scatter), so the split is not significant |
 
-Two things stand out. First, the control lies at the very end of the DR4 time span: 86 of its 95 transits precede the peak, the 9 that follow carry about half of the information on the Einstein radius, and coverage stops 1.6 timescales after the peak. Second, #0826 is a different case: 40 transits before the peak and 54 after, a brightening of at most 0.6 mag, the same Einstein radius in both fields of view (4.4 and 4.7 mas), and 4.5-4.8 mas in every time window including one restricted to baseline brightness. The control is therefore a weak guide to #0826, but its shortfall remains unexplained. The two other events with an outside estimate also read low in the catalogue (Gaia16aye, a binary lens, at 0.58 of its published value; GaiaDR3-ULENS-001 at 0.81 of an earlier model-dependent estimate), which is what DPAC's simulations lead one to expect when any blended light is present (Pucek et al. 2026).
+Two things stand out. First, the control lies at the very end of the DR4 time span: 86 of its 95 transits precede the peak, the 9 that follow carry about half of the information on the Einstein radius, and coverage stops 1.6 timescales after the peak. Second, #0826 is a different case: 40 transits before the peak and 54 after, a brightening of at most 0.6 mag, the same Einstein radius in both fields of view (4.4 and 4.7 mas), and 4.5-4.8 mas in every time window including one restricted to baseline brightness. The control is therefore a weak guide to #0826, but its shortfall remains unexplained. The two other events with an outside estimate also read low in the catalogue (Gaia16aye, a binary lens, at 0.58 of its published value; GaiaDR3-ULENS-001 at 0.81 of an earlier model-dependent estimate). Simulations of the DPAC fit (Pucek et al. 2026) find a systematic underestimate of the Einstein radius when blended light is present, and scatter skewed towards low values even without it; three events are too few to say whether the same is happening here.
 
 **GaiaDR4-ULENS-0826 (source 4511290951726598656).**
 

@@ -6,6 +6,8 @@
 
 Archived on Zenodo: the DOI [10.5281/zenodo.24809466](https://doi.org/10.5281/zenodo.24809466) always points to the latest version (the first release, 0.1.0, is [10.5281/zenodo.24809467](https://doi.org/10.5281/zenodo.24809467)). Later commits in this repository may differ from the archived versions.
 
+**Changes in 0.1.2:** eight candidate explanations for the control event's low Einstein radius were tested against the raw epoch astrometry, including a placebo test on 24 comparison stars in the same scans. None accounts for the shortfall, which stays unexplained; a brightness-dependent along-scan offset that differs between Gaia's two fields of view is seen but does not move the Einstein radius (`PAPER.md`, Section 5; `results/gaia_ml/control/`).
+
 **Changes in 0.1.1:** comparison with the consortium's published table of 192 lens masses, which had not been read for 0.1.0 (`PAPER.md`, Section 2).
 
 What this is: an independent re-check of the Gaia DR4 microlensing catalogue (`gaiadr4.vari_microlensing`, 1,360 events) for dark, heavy lenses, asking whether anything in it points to primordial black holes. It is **mostly a reproduction** of the Gaia consortium's own paper (arXiv:2612.04044) **plus a null result**. Nothing here is a detection or a confirmation of a black hole.
@@ -25,6 +27,7 @@ Main points (details and caveats in `PAPER.md`):
 | `PAPER.md`, `figures/` | the write-up and its figures |
 | `results/gaia_ml/prereg_frozen_2026-12-04T0000Z.json`, `prereg.json`, `prereg.sha256` | the rules as frozen, the same file with the log of later changes, and both checksums (the rules were not deposited publicly and were not blind to the consortium's paper; see `PAPER.md` Section 1) |
 | `results/gaia_ml/` | catalogue pass, parts A-C, `final_summary.json`; `epoch/` (first refit), `lead/` (second, separately written check), `redteam/` (third analysis by a reviewer not told the conclusions) |
+| `results/gaia_ml/control/` | tests of why the control event reads low (added in 0.1.2, outside the rules fixed in advance); code in `scripts/gaia_ml/lead/lead_control_*.py` |
 | `scripts/gaia_ml/` | all code, same sub-folders |
 | `data/gaia_ml/lit/k24_table4.csv` | published predictions transcribed from Kruszynska et al. 2024, Table 4 (cite that paper) |
 | `LICENSE`, `LICENSES.md`, `CITATION.cff`, `.zenodo.json` | licences, citation and archive metadata |
@@ -47,7 +50,16 @@ python -I scripts/gaia_ml/epoch/download_all.py         # epoch astrometry and p
 python -I scripts/gaia_ml/lead/lead_epoch_check.py      # Einstein radii from epoch astrometry, second code
 python -I scripts/gaia_ml/lead/lead_phot_check.py 18 826
 python -I scripts/gaia_ml/lead/lead_joint.py 826 base   # joint mass profile; see --help for the validation variants
+python -I scripts/gaia_ml/lead/lead_control_tests.py 18 # control tests: blend, brightness term, fixed proper motion, projection, jitter
+python -I scripts/gaia_ml/lead/lead_control_where.py    # where in time the control's information sits
+python -I scripts/gaia_ml/lead/fetch_comparison.py 24   # epoch astrometry for 24 comparison stars (one request at a time)
+python -I scripts/gaia_ml/lead/lead_control_placebo.py  # placebo and common-mode tests
+python -I scripts/gaia_ml/lead/lead_control_splits.py   # field-of-view and scan-direction splits
+python -I scripts/gaia_ml/lead/lead_control_fov_placebo.py
+python -I scripts/gaia_ml/lead/lead_control_fovmag.py   # brightness term per field of view
 ```
+
+The control tests were run in the working folder, where the epoch files sit under `data/gaia_ml/epoch/raw/` and `data/gaia_ml/control_comp/`; they were not re-run from a clean copy.
 
 `results/gaia_ml/epoch/README.md` lists the first refit's steps; `scripts/gaia_ml/redteam/` holds the third analysis.
 
